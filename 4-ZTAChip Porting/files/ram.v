@@ -1,3 +1,5 @@
+/*This module is created by Mohamed Khaled (m7md5303) for testing the ZTACHIP SoC through applying 
+real time stimulus through a camera emulator for the module OV7670 connected with ROM storing the images*/
 module camera_rom (pclk, rst_n, address, data_out);
     //declaring parameters
     parameter WORD_WIDTH = 8; 

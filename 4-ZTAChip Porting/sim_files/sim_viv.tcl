@@ -1,3 +1,13 @@
+# ---------------------------------------------------------------------------
+# ZTAChip Vivado Simulation Automation
+#
+# Automates testbench setup, source compilation, simulation execution,
+# and waveform (VCD) generation for the ZTAChip design.
+#
+# Tool: Xilinx Vivado
+#
+# Maintained by: Mohamed Khaled (m7md5303)
+# ---------------------------------------------------------------------------
 create_project zta_sim1 . 
 read_verilog -sv main_simv.sv
 read_verilog afifo2.v

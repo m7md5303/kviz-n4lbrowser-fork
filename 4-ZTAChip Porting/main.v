@@ -1,9 +1,17 @@
-//---------------------------------------------------------------------------
-// Copyright [2014] [Ztachip Technologies Inc]
+// ---------------------------------------------------------------------------
+// Copyright (2014) Ztachip Technologies Inc.
+// Original author: Vuong Nguyen
 //
-// Author: Vuong Nguyen
+// Modifications:
+// - Replaced the original MIG-based DDR3 interface with UberDDR3.
+// - Replaced the original Clock Wizard with an MMCM-based clocking module.
+// - Added VGA RGB color-channel sampling logic.
 //
-// Licensed under the Apache License, Version 2.0 (the "License");
+// FPGA port and integration modifications by:
+// Mohamed Khaled (m7md5303)
+//
+// Licensed under the Apache License, Version 2.0.
+// ---------------------------------------------------------------------------
 // you may not use this file except IN compliance with the License.
 // You may obtain a copy of the License at
 //

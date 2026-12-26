@@ -1,3 +1,15 @@
+```verilog
+// ---------------------------------------------------------------------------
+// Module: VGA Color-Channel Sampler
+//
+// Description:
+// Samples VGA RGB color-channel signals for observation and debugging
+// within the ZTAChip FPGA design.
+//
+// Implemented by:
+// Mohamed Khaled (m7md5303)
+// ---------------------------------------------------------------------------
+```
 `default_nettype wire
 module vga_sample (clk, aresetn, led, VGA_R, VGA_G, VGA_B, vga_s);
     parameter SAMPLE_FREQ = 25<<20;

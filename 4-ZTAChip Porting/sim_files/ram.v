@@ -1,3 +1,5 @@
+/*This module is created by Mohamed Khaled (m7md5303) for testing the ZTACHIP SoC through applying 
+real time stimulus through a camera emulator for the module OV7670 connected with ROM storing the images*/
 module camera_rom (pclk, rst_n, address, data_out);
     //declaring parameters
     parameter WORD_WIDTH = 8; 
@@ -15,7 +17,7 @@ module camera_rom (pclk, rst_n, address, data_out);
     //operation:
     //initialzing RAM
     initial begin
-        $readmemh("/home/mohamed/Desktop/ztachip/deliverables/afterboard/openxc7/modified_soc_sim/ztasim_v/image_data.text",mem);
+        $readmemh("image_data.text",mem);
     end
     //Rertrieving data
     always @(posedge pclk or negedge rst_n) begin

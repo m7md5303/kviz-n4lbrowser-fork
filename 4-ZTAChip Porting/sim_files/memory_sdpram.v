@@ -1,6 +1,14 @@
-/*This design was created by Mohamed Khaled intended for allowing properietary IPs to be 
-implemented on open-source platforms*/
-
+// ---------------------------------------------------------------------------
+// Portable IP implementation.
+//
+// Developed by:
+// Mohamed Khaled (m7md5303)
+//
+// Description:
+// A parameterizable, vendor-independent implementation,
+// designed to replace vendor-specific FPGA IP while supporting configurable
+// implementations for different design requirements and target platforms.
+// ---------------------------------------------------------------------------
 module memory_sdpram (doutb, addra, addrb, clk, dina, wea, ena);
 parameter ADDR_WIDTH_A = 1;
 parameter ADDR_WIDTH_B = 1;
@@ -18,12 +26,6 @@ output wire [READ_DATA_WIDTH_B-1:0] doutb;
 reg [READ_DATA_WIDTH_B-1:0] doutb_temp;
 
 reg [WRITE_DATA_WIDTH_A-1:0] mem [MEMORY_DEPTH-1:0];
-integer i;
-    initial begin
-        for (i = 0;i<MEMORY_DEPTH ;i=i+1 ) begin
-            mem[i]=0;
-        end 
-    end
 
     always @(posedge clk) begin
         doutb_temp <= mem [addrb];

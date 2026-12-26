@@ -1,3 +1,13 @@
+```makefile
+# ---------------------------------------------------------------------------
+# OpenXC7 Build Configuration
+#
+# Defines source file names, top-level modules, and target FPGA board/family
+# for the OpenXC7 toolchain.
+#
+# Maintained by: Mohamed Khaled (m7md5303)
+# ---------------------------------------------------------------------------
+```
 FAMILY  = kintex7
 PART    = xc7k325tffg900-2
 PROJECT = main

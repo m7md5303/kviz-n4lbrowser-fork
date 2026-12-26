@@ -1,3 +1,14 @@
+// ---------------------------------------------------------------------------
+// Portable IP implementation.
+//
+// Developed by:
+// Mohamed Khaled (m7md5303)
+//
+// Description:
+// A parameterizable, vendor-independent implementation,
+// designed to replace vendor-specific FPGA IP while supporting configurable
+// implementations for different design requirements and target platforms.
+// ---------------------------------------------------------------------------
 module memory_sdpram (doutb, addra, addrb, clk, dina, wea, ena);
 parameter ADDR_WIDTH_A = 1;
 parameter ADDR_WIDTH_B = 1;

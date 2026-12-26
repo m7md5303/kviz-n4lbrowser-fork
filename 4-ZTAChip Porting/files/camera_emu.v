@@ -1,5 +1,5 @@
-/*This module is created by Mohamed Khaled for testing the ZTACHIP SoC through applying real time stimulus through 
-a camera emulator for the module OV7670 connected with ROM storing the images*/
+/*This module is created by Mohamed Khaled (m7md5303) for testing the ZTACHIP SoC through applying 
+real time stimulus through a camera emulator for the module OV7670 connected with ROM storing the images*/
 module camera_emu (sioc, siod, rst_n, pwdn, xclk, pclk, data, hsync_cam, tvalid_cam, tready_in);
     //defining ports
     input wire pclk; //camera system clock

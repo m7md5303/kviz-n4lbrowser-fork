@@ -1,3 +1,11 @@
+// ---------------------------------------------------------------------------
+// Module: SYNC_LATCH
+//
+// Description:
+// Parameterizable LUT-based feedback structure implementing latch-like
+// behavior.
+//
+// ---------------------------------------------------------------------------
 module SYNC_LATCH #(parameter DATA_WIDTH=32)
    (
       input enable_in,

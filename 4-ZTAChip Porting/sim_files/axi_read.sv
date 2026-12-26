@@ -1,3 +1,25 @@
+// ---------------------------------------------------------------------------
+// Derived from the original ZTAChip VHDL simulation files.
+//
+// SystemVerilog translation by:
+// Mohamed Khaled (m7md5303)
+//
+// Original copyright:
+// Copyright (2014) Ztachip Technologies Inc.
+// Original author: Vuong Nguyen
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at:
+//
+// http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+// ---------------------------------------------------------------------------
 module axi_read (clock_in, reset_in, axislave_clock_in, axislave_araddr_in, axislave_arlen_in, axislave_arvalid_in, 
 axislave_arid_in, axislave_arlock_in, axislave_arcache_in, axislave_arprot_in, axislave_arqos_in, axislave_rid_out, 
 axislave_rvalid_out, axislave_rlast_out, axislave_rdata_out, axislave_rresp_out, axislave_arready_out, axislave_rready_in, 
