@@ -1,0 +1,2 @@
+source attach.tcl
+shutdown

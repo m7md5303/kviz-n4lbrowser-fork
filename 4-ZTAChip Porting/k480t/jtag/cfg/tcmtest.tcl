@@ -1,0 +1,17 @@
+# tcmtest.tcl: TCM (0x0-0x3fff, ram2r1w_4096: double-pumped as delivered, two 1x RAMs with DPUMP=single) write/read over JTAG
+source attach.tcl
+halt
+puts "TT before [mdw 0x3000 4]"
+mww 0x3000 0x11223344
+mww 0x3004 0x55667788
+mww 0x3008 0x99aabbcc
+mww 0x300c 0xddeeff00
+puts "TT words  [mdw 0x3000 4]"
+mwh 0x3010 0xbeef
+mwb 0x3013 0x5a
+puts "TT part   [mdw 0x3010 1]"
+mww 0x0100 0xa5a5a5a5
+mww 0x1ff0 0x0badf00d
+puts "TT 0x100 [mdw 0x0100 1] 0x1ff0 [mdw 0x1ff0 1]"
+puts "TT again  [mdw 0x3000 4]"
+shutdown
