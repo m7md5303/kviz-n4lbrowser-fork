@@ -1,7 +1,7 @@
 # KViz N4L Knowledge Browser
 ## Table of Contents:-
-- Web Demo
-- Introduction
+-   Web Demo
+-   Introduction
 -	System Architecture
 -	Compiler Role
 -	Home Page
@@ -9,8 +9,9 @@
 -	Search Toolbox
 -	Graph and Notes Browsers
 -	Markdown Browser
-- Remove from Database
+-   Remove from Database
 -	Conclusion
+-   License
 -	Author
 
 ## Web Demo
@@ -177,6 +178,10 @@ The way of running the compiler script may differ in OS other than the Ubuntu 22
 
 ## Conclusion
 As a conclusion, KViz provides more than one viewing mode for allowing users of different preferences to have the availability to surf through the knowledge database. The project shows high potential in contributing to the portability of knowledge, specially those related to Hardware and Software Projects Documentation.
+
+## License
+
+<p>The project is under <strong>GPL License V2.0</strong></p>
 
 ## Author
 
