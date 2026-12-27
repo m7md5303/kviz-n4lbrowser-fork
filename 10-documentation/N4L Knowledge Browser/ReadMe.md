@@ -101,7 +101,7 @@ This toolbox allows the user to search among 7 different search filters. If one 
 
 - Node entry: This one is used when the user is concerned about a certain node in general and wants to retrieve its relations whether when it comes as a source or a destination.
 
-As mentioned before, when any entry is left without modification, this category is not filtered in the search. The Search toolbox controls simultaneously the Graph view and the Notes View.  
+As mentioned before, when any entry is left without modification, this category is not filtered in the search. Thus, if all entries were left empty, all notes and relations would be retrieved. The Search toolbox controls simultaneously the Graph view and the Notes View.  
 
 ## Graph and Notes Browsers
 KViz supports browsing through N4L relations whether in graph setting or textual lines. Both views are explained in the following sub-sections.
